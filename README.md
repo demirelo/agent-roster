@@ -56,6 +56,8 @@ Repeated models create separate independent seats: `opus x2, sonnet`.
 
 The default is **qualified consensus**: every seat accepts or accepts with a non-material caveat, and no material evidence-backed objection remains.
 
+A material objection must point to a decision-changing issue, provide checkable support, and state what would resolve it. An unresolved factual objection triggers verification or `no consensus`; an unresolved preference conflict goes to the user or another named decision owner.
+
 You can request:
 
 - `consensus=unanimity`
@@ -63,7 +65,7 @@ You can request:
 - `judge=<model>`
 - `decision=<verifier or threshold>`
 
-Supermajority is useful for preferences and reversible choices. It does not turn a factual claim into truth.
+Supermajority is a task-specific fallback for low-stakes, reversible, time-sensitive choices. It does not turn a factual claim into truth and must not override an unresolved factual objection.
 
 ## Common tasks
 
@@ -74,7 +76,7 @@ Supermajority is useful for preferences and reversible choices. It does not turn
 - Software: isolate competing implementations or assign disjoint ownership for cooperative work.
 - Research writing: use independent claim maps and reviews, one lead writer or editor, and explicit citation and authorship gates.
 
-See the runnable prompt patterns in [examples](examples/) and the detailed [consensus protocol](references/protocol.md).
+See the runnable prompt patterns in [examples](examples/), the [live Terra/Luna/Ox Alpha run](examples/live-three-model-run.md), and the detailed [consensus protocol](references/protocol.md).
 
 ## Install
 
@@ -124,6 +126,7 @@ references/protocol.md        full consensus and messaging contract
 references/research-writing.md research-article adapter
 references/interaction-tax.md evidence and scope limits
 examples/                     task-specific prompts and expected flow
+examples/live-three-model-run.md real cross-harness consensus run
 scripts/install.sh            non-overwriting symlink installer
 ```
 

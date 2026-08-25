@@ -72,6 +72,17 @@ Use the rule the user chose. Otherwise use qualified consensus.
 - **Judge:** the named judge decides after addressing every material objection; preserve rejected minority reasoning.
 - **Verifier threshold:** deterministic tests or thresholds decide; agent agreement cannot override a failure.
 
+Under the default rule, an objection is material only when it:
+
+1. names a specific claim, assumption, constraint, requirement, risk, or value choice;
+2. explains how it could change the decision or output;
+3. provides checkable evidence, a falsifiable rationale, or an explicit value conflict; and
+4. states what evidence, test, repair, or owner decision could resolve it.
+
+Time-box deliberation in proportion to task risk. Unresolved material factual objections trigger verification or an uncertainty-marked `no consensus`; a vote cannot erase them. Route unresolved value or preference conflicts to the user or another named decision owner. Use a supermajority fallback only when it was declared in advance for low-stakes, reversible, latency-sensitive work and no material factual objection remains.
+
+The lead's materiality rulings must be reasoned, logged, and reviewable. When practical, use an independent or rotating facilitator and allow a disputed ruling to escalate to the verifier or decision owner.
+
 For the late consensus check, circulate the proposed result and require:
 
 ```yaml
@@ -81,7 +92,7 @@ evidence: support for the objection
 required_change: smallest change that would resolve it
 ```
 
-A bare rejection does not block consensus, but an evidence-backed material rejection does. The lead may run one focused repair round, then must either verify consensus or report no consensus.
+A bare rejection does not block consensus, but an evidence-backed material rejection does. The lead may run one focused repair round, then must either verify consensus or report no consensus. An unavailable seat has not accepted; report the incomplete check rather than counting silence as assent.
 
 ## Task patterns
 

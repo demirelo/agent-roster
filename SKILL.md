@@ -3,7 +3,7 @@ name: agent-roster
 description: Coordinate a user-named roster of models or agents toward a higher-quality consensus without premature convergence. Use when several LLMs should solve, create, review, improve, diagnose, plan, recommend, design, or decide together.
 license: MIT
 metadata:
-  version: "0.1.0"
+  version: "0.1.1"
 ---
 
 # Agent Roster
@@ -31,7 +31,7 @@ Preserve requested model order and repeated seats. Resolve names against the har
 
 ## Set the consensus rule
 
-Honor an explicit rule such as unanimity, supermajority, judge decision, or verifier threshold. Otherwise use qualified consensus: every seat must return `accept` or `accept-with-caveat`, and no unresolved objection may identify a material factual, logical, safety, or verification failure. If that bar is not met, report no consensus rather than manufacturing one.
+Honor an explicit rule such as unanimity, supermajority, judge decision, or verifier threshold. Otherwise use qualified consensus: every seat must return `accept` or `accept-with-caveat`, and no unresolved objection may identify a material factual, logical, safety, or verification failure. A material objection must identify the affected issue, explain its likely effect, offer checkable support, and state a resolution path. If that bar is not met, report no consensus rather than manufacturing one.
 
 ## Run the roster
 
