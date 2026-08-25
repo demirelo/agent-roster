@@ -1,12 +1,14 @@
 # Agent Roster
 
-Agent Roster is a portable Agent Skill for coordinating a user-chosen group of LLMs toward a better-supported consensus.
+[![Validate skill](https://github.com/demirelo/agent-roster/actions/workflows/validate.yml/badge.svg)](https://github.com/demirelo/agent-roster/actions/workflows/validate.yml)
+
+Agent Roster is a portable Agent Skill for coordinating a user-chosen group of LLMs toward a better-supported consensus without treating agreement as proof.
 
 ```text
 sol, terra, luna | decide: should we adopt this architecture?
 ```
 
-It keeps the first pass independent, compares the real disagreements, asks agents to test or revise their positions, and checks the final answer for explicit acceptance or unresolved objections.
+The pattern is simple: independent work first, then evidence and narrowly scoped requests. Only after each seat has revised its position does the roster draft and test a consensus answer.
 
 ## Why
 
