@@ -1,0 +1,4 @@
+interface:
+  display_name: "Agent Roster"
+  short_description: "Coordinate a user-selected model roster"
+  default_prompt: "Use $agent-roster sol, terra, luna | improve research article: paper.md"
