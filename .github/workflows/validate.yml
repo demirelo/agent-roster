@@ -20,3 +20,7 @@ jobs:
         run: skills-ref validate "$GITHUB_WORKSPACE"
       - name: Check installer syntax
         run: bash -n scripts/install.sh
+      - name: Test installer behaviour
+        run: bash scripts/test_install.sh
+      - name: Check relative Markdown links
+        run: python scripts/check_links.py
